@@ -2,7 +2,7 @@
 
 I recently completed an internship in **AI Operations at Kapture CX**. I’m pursuing a B.E. in AI and Machine Learning and will graduate in 2027.
 
-I like turning little things I notice in everyday life into projects. I enjoy figuring out how they should work just as much as making them beautiful.
+I like turning little things I notice in everyday life into projects. I enjoy figuring out how they should work just as much as making them look beautiful.
 
 **[LinkedIn →](https://www.linkedin.com/in/surabhi-singh-74a268213/)**　 **[Email me →](mailto:subhi.singh1808@gmail.com)**
 
