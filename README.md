@@ -1,35 +1,19 @@
-<div align="center">
-<img src="./assets/purple/header-aiml.svg" width="100%" alt="Surabhi Singh · AI Operations, AI/ML and product research">
+<img width="100%" src="./assets/midnight/banner.png" alt="Hi, I’m Surabhi Singh — AI/ML / Product Research / AI Operations">
 
-<a href="https://www.linkedin.com/in/surabhi-singh-74a268213/"><img src="./assets/purple/linkedin-serif.svg" alt="LinkedIn"></a> <a href="mailto:subhi.singh1808@gmail.com"><img src="./assets/purple/email-serif.svg" alt="Email Surabhi"></a>
-</div>
+I recently completed an internship in **AI Operations at Kapture CX**. I’m pursuing a B.E. in AI and Machine Learning and will graduate in 2027.
 
-### Now
+I like turning little things I notice in everyday life into projects. I enjoy figuring out how they should work just as much as making them beautiful.
 
-| Focus | Details |
-| --- | --- |
-| **Work** | AI Operations at Kapture CX |
-| **Education** | B.E. in Artificial Intelligence and Machine Learning (AI & ML) · Graduating in 2027 |
+**[LinkedIn →](https://www.linkedin.com/in/surabhi-singh-74a268213/)**　 **[Email me →](mailto:subhi.singh1808@gmail.com)**
 
-### Projects
+## On my workbench
 
-| Project | My work | Explore |
-| --- | --- | --- |
-| **[NexusRoute](https://github.com/Surabhi180/NexusRoute)** | A voice assistant for customer support. It combines keyword and semantic search to find relevant documentation, then uses LangGraph to guide the conversation. | [Download MP4](https://raw.githubusercontent.com/Surabhi180/NexusRoute/main/NexusRoute_demo_video.mp4) |
-| **[Eggys](https://github.com/Surabhi180/eggys)** | An illustrated egg timer with four presets, a kitchen bell and a countdown you can tuck into a tiny strip while you cook. | [Live](https://eggys-eta.vercel.app/) |
-| **[Kab Tak?](https://github.com/Surabhi180/KabTak)** | I researched the market and created user personas for our hackathon team’s cash-flow forecasting tool for small businesses at Srujana Tech Fest 2026. | [Report](https://github.com/Surabhi180/KabTak/blob/main/docs/report/PROJECT_REPORT.md) |
+<a href="https://github.com/Surabhi180/NexusRoute"><picture><source media="(max-width: 700px)" srcset="./assets/midnight/nexusroute-mobile.png"><img width="100%" src="./assets/midnight/nexusroute.png" alt="NexusRoute. A voice assistant that uses Hybrid RAG to turn customer complaints into step-by-step guidance based on relevant support documents. Python · LangGraph · FAISS · BM25 · Whisper AI / ML"></picture></a>
 
-### Stack
+<a href="https://eggys-eta.vercel.app/"><picture><source media="(max-width: 700px)" srcset="./assets/midnight/eggys-mobile.png"><img width="100%" src="./assets/midnight/eggys.png" alt="Eggys. An egg timer with four presets, a tiny kitchen bell, and custom illustrations created in Figma. React · TypeScript · Vite · Figma LIVE APP"></picture></a>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,ts,js,react,vite,git,github&theme=dark" alt="Python, TypeScript, JavaScript, React, Vite, Git and GitHub">
-</p>
+<a href="https://github.com/Surabhi180/KabTak"><picture><source media="(max-width: 700px)" srcset="./assets/midnight/kabtak-mobile.png"><img width="100%" src="./assets/midnight/kabtak.png" alt="Kab Tak? I conducted product–market fit research and created user personas for our hackathon team’s cash-flow forecasting tool for small businesses. Srujana Tech Fest 2026 RESEARCH"></picture></a>
 
-### A little hungry for commits
+## Progress, pixel by pixel
 
-<div align="center">
-<img src="./assets/snake.svg" width="100%" alt="A lavender snake following a snapshot of my GitHub contributions">
-<br><br>
-<img src="https://streak-stats.demolab.com?user=Surabhi180&theme=tokyonight&background=18162D&ring=B8A1FA&fire=EEDAFF&dates=CABCF8&sideNums=D8C6FF&sideLabels=EFEAFF&hide_border=true" alt="Surabhi’s GitHub streak">
-<img src="./assets/purple/footer.svg" width="100%" alt="">
-</div>
+<img width="100%" src="./assets/midnight/snake.svg" alt="A mint snake following a snapshot of my GitHub contributions">
