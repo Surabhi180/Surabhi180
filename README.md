@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/header.svg" width="100%" alt="Surabhi Singh · Applied AI, web development and product research">
+<img src="./assets/header.svg" width="100%" alt="Surabhi Singh · AI Operations, web development and product research">
 
 <a href="https://github.com/Surabhi180?tab=repositories"><img src="./assets/code.svg" alt="Repositories"></a> <a href="https://raw.githubusercontent.com/Surabhi180/NexusRoute/main/NexusRoute_demo_video.mp4"><img src="./assets/demo.svg" alt="Download NexusRoute demo (MP4)"></a> <a href="https://eggys-eta.vercel.app/"><img src="./assets/eggys.svg" alt="Try Eggys"></a>
 </div>
