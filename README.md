@@ -1,7 +1,7 @@
 <div align="center">
 <img src="./assets/purple/header.svg" width="100%" alt="Surabhi Singh · AI Operations, web development and product research">
 
-<a href="https://github.com/Surabhi180?tab=repositories"><img src="./assets/purple/code.svg" alt="Repositories"></a> <a href="https://raw.githubusercontent.com/Surabhi180/NexusRoute/main/NexusRoute_demo_video.mp4"><img src="./assets/purple/demo.svg" alt="Download NexusRoute demo (MP4)"></a> <a href="https://eggys-eta.vercel.app/"><img src="./assets/purple/eggys.svg" alt="Try Eggys"></a>
+<a href="mailto:subhi.singh1808@gmail.com"><img src="./assets/purple/email.svg" alt="Email Surabhi"></a>
 </div>
 
 ### Now
