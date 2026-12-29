@@ -1,7 +1,7 @@
 <div align="center">
-<img src="./assets/header.svg" width="100%" alt="Surabhi Singh · AI Operations, web development and product research">
+<img src="./assets/purple/header.svg" width="100%" alt="Surabhi Singh · AI Operations, web development and product research">
 
-<a href="https://github.com/Surabhi180?tab=repositories"><img src="./assets/code.svg" alt="Repositories"></a> <a href="https://raw.githubusercontent.com/Surabhi180/NexusRoute/main/NexusRoute_demo_video.mp4"><img src="./assets/demo.svg" alt="Download NexusRoute demo (MP4)"></a> <a href="https://eggys-eta.vercel.app/"><img src="./assets/eggys.svg" alt="Try Eggys"></a>
+<a href="https://github.com/Surabhi180?tab=repositories"><img src="./assets/purple/code.svg" alt="Repositories"></a> <a href="https://raw.githubusercontent.com/Surabhi180/NexusRoute/main/NexusRoute_demo_video.mp4"><img src="./assets/purple/demo.svg" alt="Download NexusRoute demo (MP4)"></a> <a href="https://eggys-eta.vercel.app/"><img src="./assets/purple/eggys.svg" alt="Try Eggys"></a>
 </div>
 
 ### Now
@@ -30,6 +30,6 @@
 <div align="center">
 <img src="./assets/snake.svg" width="100%" alt="A lavender snake following a snapshot of my GitHub contributions">
 <br><br>
-<img src="https://streak-stats.demolab.com?user=Surabhi180&theme=tokyonight&hide_border=true" alt="Surabhi’s GitHub streak">
-<img src="./assets/footer.svg" width="100%" alt="">
+<img src="https://streak-stats.demolab.com?user=Surabhi180&theme=tokyonight&background=18162D&ring=B8A1FA&fire=EEDAFF&dates=CABCF8&sideNums=D8C6FF&sideLabels=EFEAFF&hide_border=true" alt="Surabhi’s GitHub streak">
+<img src="./assets/purple/footer.svg" width="100%" alt="">
 </div>
