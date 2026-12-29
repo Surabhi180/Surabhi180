@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/purple/header-serif.svg" width="100%" alt="Surabhi Singh · AI Operations, web development and product research">
+<img src="./assets/purple/header-aiml.svg" width="100%" alt="Surabhi Singh · AI Operations, AI/ML and product research">
 
 <a href="https://www.linkedin.com/in/surabhi-singh-74a268213/"><img src="./assets/purple/linkedin-serif.svg" alt="LinkedIn"></a> <a href="mailto:subhi.singh1808@gmail.com"><img src="./assets/purple/email-serif.svg" alt="Email Surabhi"></a>
 </div>
