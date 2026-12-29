@@ -4,5 +4,5 @@
     <rect x="18" y="11" width="16" height="12" rx="2"/>
     <path d="M19 12l7 6 7-6"/>
   </g>
-  <text x="44" y="21" fill="#412470" font-family="Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">EMAIL</text>
+  <text x="44" y="21" fill="#412470" font-family="Times New Roman, Liberation Serif, Times, serif" font-size="13" font-weight="700" letter-spacing="1">EMAIL</text>
 </svg>
