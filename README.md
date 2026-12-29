@@ -30,6 +30,6 @@
 <div align="center">
 <img src="./assets/snake.svg" width="100%" alt="A lavender snake following a snapshot of my GitHub contributions">
 <br><br>
-<img src="https://streak-stats.demolab.com?user=Surabhi180&theme=tokyonight&hide_border=true" alt="Surabhi’s GitHub streak">
+<img src="https://streak-stats.demolab.com?user=Surabhi180&theme=dark&background=081D34&ring=58DFCE&fire=92F2DD&currStreakLabel=58DFCE&sideLabels=DCFDF9&dates=A5CADA&hide_border=true" alt="Surabhi’s GitHub streak">
 <img src="./assets/footer.svg" width="100%" alt="">
 </div>
