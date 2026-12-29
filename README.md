@@ -1,7 +1,7 @@
 <div align="center">
 <img src="./assets/purple/header.svg" width="100%" alt="Surabhi Singh · AI Operations, web development and product research">
 
-<a href="mailto:subhi.singh1808@gmail.com"><img src="./assets/purple/email.svg" alt="Email Surabhi"></a>
+<a href="https://www.linkedin.com/in/surabhi-singh-74a268213/"><img src="./assets/purple/linkedin.svg" alt="LinkedIn"></a> <a href="mailto:subhi.singh1808@gmail.com"><img src="./assets/purple/email.svg" alt="Email Surabhi"></a>
 </div>
 
 ### Now
