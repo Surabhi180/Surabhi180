@@ -8,7 +8,7 @@
 
 | Focus | Details |
 | --- | --- |
-| **Work** | AI Operations at Kapture |
+| **Work** | AI Operations at Kapture CX |
 | **Education** | B.E. in Artificial Intelligence and Machine Learning (AI & ML) · Graduating in 2027 |
 
 ### Projects
